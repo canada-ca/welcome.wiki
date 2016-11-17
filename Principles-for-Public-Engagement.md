@@ -41,7 +41,8 @@ What does this look like?
 * Engagement is designed with the target audience in mind and conducted in a manner that respects their needs and preferences, including options offline and online.
 * We maximize participation by going where the conversations are already happening.
 
-**Accountable and Responsive**
+**Accountable and Responsive**  
+
 We commit to accurately reflecting what we hear from citizens. We report back to participants to explain our decisions including how their input was used. 
 What does this look like? 
 
