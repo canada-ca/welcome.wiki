@@ -9,7 +9,8 @@ Open engagement and constructive dialogue with the public results in better prog
 
 _Relationship between principles and guidance._
 
-**Open and Transparent**
+**Open and Transparent**  
+
 We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions. 
 
 What does this look like?   
