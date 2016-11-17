@@ -1,1 +1,1 @@
-<p align="right">''[[Principes directeurs des consultations et de la mobilization du public  | français]]''</p>
+<p align="right">''[[français|Principes directeurs des consultations et de la mobilization du public]]''</p>
