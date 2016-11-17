@@ -1,5 +1,4 @@
-<p align="right">[[English| Principles for Public Engagement]]</p>
-#Principes directeurs des consultations et de la participation du public  
+<p align="right">[[English| Principles for Public Engagement - Draft]]</p>
 
 Le gouvernement du Canada reconnaît que la participation significative du public représente un élément important d’un gouvernement efficace, ouvert et transparent. Nous nous engageons à faire participer le public et les intervenants à l’élaboration de nos priorités, politiques, programmes et services.
 
