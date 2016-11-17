@@ -19,7 +19,7 @@ What does this look like?
 * The default option will be that engagement opportunities are open to the public.
 * Digital?
 * We record what we heard and make it available to the public in summary reports and, when possible, open data sets.
-* Co-creating the engagement process itself?
+* _Co-creating the engagement process itself?_
 
 **Meaningful and Relevant**  
 
@@ -60,7 +60,7 @@ What does this look like?
 
 * We define success at the outset of planning and evaluate our engagement.
 * We continually build our capacity to engage the public, taking intelligent risks with new methods and tools, until results match expectations.
-* __“Participating in a government consultation should not be like putting your head in a vice.”__
-__* Participants should have an engaging experience that is positive and wherever possible, enjoyable.__
+* _“Participating in a government consultation should not be like putting your head in a vice.”_
+* _Participants should have an engaging experience that is positive and wherever possible, enjoyable._
 * We engage with and connect more stakeholders from different sectors to identify new solutions.
 
