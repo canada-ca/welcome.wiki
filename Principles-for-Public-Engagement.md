@@ -4,6 +4,7 @@
 The Government of Canada recognizes that meaningful public engagement is an important part of an effective, open, and transparent government. We are committed to engaging the public and stakeholders in the development of our priorities, policies, programs and services. 
 
 _Define scope and terms. _
+
 Open engagement and constructive dialogue with the public results in better programs and services for Canadians. While engagement takes many forms—from ongoing collaboration with groups, to broad public consultation on social issues—we commit to demonstrating the following principles across our public engagement: 
 
 _Relationship between principles and guidance. _
