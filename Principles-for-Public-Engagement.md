@@ -12,26 +12,30 @@ _Relationship between principles and guidance._
 **Open and Transparent**
 We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions. 
 
-What does this look like? 
+What does this look like?   
+
 * We will let Canadians and stakeholders know about opportunities for input, with accurate and timely information available online at a minimum, and ensure sufficient time for participation.
 * The default option will be that engagement opportunities are open to the public.
 * Digital?
 * We record what we heard and make it available to the public in summary reports and, when possible, open data sets.
 * Co-creating the engagement process itself?
 
-**Meaningful and Relevant**
+**Meaningful and Relevant**  
+
 We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what is up for discussion and the scope of change possible. 
 
-What does this look like? 
+What does this look like?   
+
 * We engage with Canadians where there is a meaningful opportunity for public input to influence public decisions. We do not engage as a “check the box” exercise.
 * We proactively communicate with Canadians about decisions regardless of whether they’re made after public engagement or not.
 * We instill a shared sense of purpose and understanding of the issues. We provide information early and often, and when appropriate access to expertise, so that people can participate in an informed way.
 * We clearly communicate with Canadians about the engagement process and how they can participate.
 
-**Accessible and Inclusive**
+**Accessible and Inclusive**  
+
 We include a range of views and perspectives that is representative of stakeholders and target audiences. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, digital, or other. 
 
-What does this look like? 
+What does this look like?   
 * Locations are geographically accessible to the target audience and barrier-free.
 * Materials are available in plain language, in both official languages, and in alternative formats where appropriate.
 * Engagement is designed with the target audience in mind and conducted in a manner that respects their needs and preferences, including options offline and online.
