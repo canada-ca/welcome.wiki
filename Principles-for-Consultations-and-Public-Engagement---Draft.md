@@ -1,6 +1,5 @@
 <p align="right">[[français|Principes directeurs des consultations et de la mobilization du public]]</p>
 
-# Principles for Consultations and Public Engagement - DRAFT 
 The Government of Canada recognizes that meaningful public engagement is an important part of an effective, open, and transparent government. We are committed to engaging the public and stakeholders in the development of our priorities, policies, programs and services. 
 
 _Define scope and terms._
