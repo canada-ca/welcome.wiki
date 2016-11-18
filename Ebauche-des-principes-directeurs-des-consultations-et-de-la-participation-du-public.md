@@ -2,11 +2,9 @@
 
 Le gouvernement du Canada reconnaît que la participation significative du public représente un élément important d’un gouvernement efficace, ouvert et transparent. Nous nous engageons à faire participer le public et les intervenants à l’élaboration de nos priorités, politiques, programmes et services.
 
-_Définition de la portée et du mandat._
 
 Une participation ouverte et un dialogue constructif avec le public se traduisent par de meilleurs programmes et services pour les Canadiens. Bien que la mobilisation se fasse sous diverses formes— qu’il s’agisse d’une collaboration avec des groupes ou d’une vaste consultation publique sur des enjeux sociaux — nous nous engageons à intégrer les principes suivants à toutes les facettes de notre interaction avec le public.
 
-_Rapport entre les principes et l’orientation._
 
 **Ouverture et transparence**  
 
