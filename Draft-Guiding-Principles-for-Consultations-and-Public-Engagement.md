@@ -42,3 +42,6 @@ Do these principles resonate? Anything missing? Redundant?
 What do they look like in practice? 
 
 What would you need to see to know that these principles were followed?
+
+____
+[Opportunities and Enablers](Opportunities and Enablers)
