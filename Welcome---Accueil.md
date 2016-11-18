@@ -1,4 +1,4 @@
 
 In progress - En cours
 
-See sidebar.
+See sidebar - Voir encadré marginal
