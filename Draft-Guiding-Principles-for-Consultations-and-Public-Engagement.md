@@ -31,3 +31,15 @@ We commit to accurately reflecting what we hear from citizens. We report back to
 **Progressive and Adaptable**
 
 We commit to continuous learning and adaptation in our public engagement, and to promoting a culture of engagement, consultation, and collaboration across the public service. We build on our successes, learn from our failures, and share our experiences. 
+
+
+____
+As a participant… 
+As a stakeholder organization…
+As a citizen…. 
+As a decision-maker…
+Do these principles resonate? Anything missing? Redundant?
+
+What do they look like in practice? 
+
+What would you need to see to know that these principles were followed?
