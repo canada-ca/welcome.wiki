@@ -41,4 +41,4 @@ Qu’auriez-vous besoin de voir pour savoir si ces principes ont été suivis?
 En général – Qu’est-ce qui est « bien » pour vous? 
 
 _____
-[Opportunities and Enablers](Opportunities and Enablers)
+[Possibilites et outils habilitants](Possibilités et outils habitants)
