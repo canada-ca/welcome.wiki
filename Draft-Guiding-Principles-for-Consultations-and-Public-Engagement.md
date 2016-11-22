@@ -118,7 +118,7 @@ Accessible and Inclusive
 
 •      Is there a need for a Centre of Expertise
 
-
+Open and Transparent
 
 •      Building on engagement – feeling the way through the process under different circumstances
 
