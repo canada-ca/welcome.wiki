@@ -46,7 +46,10 @@ What would you need to see to know that these principles were followed?
 
 # Rough Notes
 
-Meaningful and Relevant
+**Meaningful and Relevant**  
+
+We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
+is up for discussion and the scope of change possible. 
 
 
 •      First half resonates but not the second half
