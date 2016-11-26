@@ -48,9 +48,8 @@ What would you need to see to know that these principles were followed?
 
 **Meaningful and Relevant**  
 
-We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
-is up for discussion and the scope of change possible. 
-
+"We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
+is up for discussion and the scope of change possible." 
 
 •      First half resonates but not the second half
 
@@ -85,7 +84,9 @@ General Comments
 
 •      How can you get to people that you don’t normally talk to (90%)
 
-Open and Transparent
+**Open and Transparent**  
+
+"We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions."
 
 •      Language – struck the group as a traditional gov framework a top down approach
 
@@ -105,7 +106,9 @@ Open and Transparent
 
 •      Strive for broader input
 
-Accessible and Inclusive
+**Accessible and Inclusive**  
+
+We include a range of views and perspectives that is representative of stakeholders and target audiences. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, digital, or other.
 
 •      Cost-benefit analysis – limited set of resources – how do you maximize?
 
@@ -129,7 +132,9 @@ Open and Transparent
 
 •      Fluidity and continuity are needed; there are ebbs and flows – how do find past expertise and help the new teams? Is there a way to always move forward
 
-Open and Transparent
+**Open and Transparent**  
+
+"We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions." 
 
 •      Resonated
 
@@ -155,7 +160,7 @@ o   E.g. Zoning bylaws
 
 •      Can it have the same level of voice as someone in the room?
 
-General
+**General**
 
 •      Found some repetition
 
