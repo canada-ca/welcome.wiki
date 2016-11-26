@@ -47,7 +47,6 @@ What would you need to see to know that these principles were followed?
 # Rough Notes
 
 **Meaningful and Relevant**  
-
 "We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
 is up for discussion and the scope of change possible." 
 
@@ -106,8 +105,7 @@ General Comments
 •      Strive for broader input
 
 **Accessible and Inclusive**  
-
-We include a range of views and perspectives that is representative of stakeholders and target audiences. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, digital, or other.
+"We include a range of views and perspectives that is representative of stakeholders and target audiences. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, digital, or other."
 
 •      Cost-benefit analysis – limited set of resources – how do you maximize?
 
@@ -121,19 +119,17 @@ We include a range of views and perspectives that is representative of stakehold
 
 •      How do you know it’s inclusive? Need for centralized body that’s intentional in standardizing for public engagement
 
-•      Is there a need for a Centre of Expertise
+•      Is there a need for a Centre of Expertise?
 
-Open and Transparent
+
+**Open and Transparent**  
+"We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions."
 
 •      Building on engagement – feeling the way through the process under different circumstances
 
 •      Start small and build capacity using external consultants – sweet spot on over- engagement vs learning on past experiences
 
-•      Fluidity and continuity are needed; there are ebbs and flows – how do find past expertise and help the new teams? Is there a way to always move forward
-
-**Open and Transparent**  
-
-"We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions." 
+•      Fluidity and continuity are needed; there are ebbs and flows – how do find past expertise and help the new teams? Is there a way to always move forward 
 
 •      Resonated
 
