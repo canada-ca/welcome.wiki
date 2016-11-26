@@ -85,7 +85,6 @@ General Comments
 •      How can you get to people that you don’t normally talk to (90%)
 
 **Open and Transparent**  
-
 "We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions."
 
 •      Language – struck the group as a traditional gov framework a top down approach
