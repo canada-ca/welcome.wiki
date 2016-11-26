@@ -45,6 +45,7 @@ What would you need to see to know that these principles were followed?
 
 
 # Rough Notes
+Initially from GovMaker 2016
 
 **Meaningful and Relevant**  
 "We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
