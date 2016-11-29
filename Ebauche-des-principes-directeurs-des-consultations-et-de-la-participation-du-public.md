@@ -25,7 +25,9 @@ Nous nous engageons à tenir compte avec précision des commentaires que nous on
 **Progrès et flexibilité**  
 
 Nous préconisons l’apprentissage et l’adaptation continus dans le cadre de nos activités de mobilisation du public. Nous nous engageons à promouvoir une culture de participation, de consultation et de collaboration dans l’ensemble de la fonction publique. Nous misons sur nos réalisations, apprenons de nos erreurs et partageons nos expériences.
-	
+
+_**Note:** Cet ensemble de principes a été élaboré par le Groupe de travail sur les principes et lignes directrices de la communauté de pratique des consultations du gouvernement du Canada, en collaboration avec la communauté. Il a été informé par une analyse des meilleures pratiques nationales et internationales, y compris des cadres, des politiques et des lignes directrices en vigueur dans les ministères fédéraux, et a bénéficié d'un atelier sur les principes du dialogue ouvert lors du Forum Canadien du dialogue ouvert 2016._	
+
 ----
 En tant que participant…   
 En tant qu’organisation d’intervenants…  
