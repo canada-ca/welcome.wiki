@@ -5,34 +5,33 @@ _Note: this page is currently being updated informed by discussions at GovMaker 
 The Government of Canada recognizes that meaningful public engagement is an important part of an effective, open, and transparent government. We are committed to engaging the public and stakeholders in the development of our priorities, policies, programs and services. 
 
 
-Open engagement and constructive dialogue with the public results in better programs and services for Canadians. While engagement takes many forms—from ongoing collaboration with groups, to broad public consultation on social issues—we commit to demonstrating the following principles across our public engagement: 
+Open engagement and constructive dialogue with the public results in better programs and services for Canadians. While engagement takes many forms — from ongoing collaboration with groups, to broad public consultation on transformative policy issues — we commit to demonstrating the following principles across our public engagement: 
 
 
 **Open and Transparent**  
 
-We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what happened with their input and how it influenced decisions. 
+We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what the purpose of engagement and how their input will be used.
 
 
 **Meaningful and Relevant**  
 
-We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
-is up for discussion and the scope of change possible. 
+We [listen and] talk to interested and affected Canadians about issues that matter to them. [When we convene participants], we are clear about what is up for discussion and the scope of change possible. 
 
 
 **Accessible and Inclusive**  
 
-We include a range of views and perspectives that is representative of stakeholders and target audiences. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, digital, or other. 
+We include a range of views and perspectives that reflect the diversity of stakeholders and target populations. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, information, digital, or other. We offer a variety of channels/mixed methods to engage. 
 
 **Accountable and Responsive**  
 
-We commit to accurately reflecting what we hear from citizens. We report back to participants to explain our decisions including how their input was used. 
+We commit to accurately reflecting what we hear from citizens. We report back to participants and to Canadians to explain our decisions including how input was used. 
 
 
 **Progressive and Adaptable**
 
-We commit to continuous learning and adaptation in our public engagement, and to promoting a culture of engagement, consultation, and collaboration across the public service. We build on our successes, learn from our failures, and share our experiences. 
+We commit to continuous learning and adaptation in our approach to public engagement, and to promoting a culture of engagement, consultation, and collaboration across the public service. We build on our successes, learn from our failures, and share our experiences. 
 
-_**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit)._
+_**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit).__This version includes/addresses feedback gathered as a result of engaging stakeholders at GovMaker 2016 in Fredericton and through posting here._
 
 ____
 As a participant…   
@@ -48,7 +47,7 @@ What would you need to see to know that these principles were followed?
 
 
 # Rough Notes
-Initially from GovMaker 2016
+Initially from GovMaker 2016.
 
 **Meaningful and Relevant**  
 "We bring impacted and interested Canadians to the table to talk about issues that matter to them. We are clear about what 
