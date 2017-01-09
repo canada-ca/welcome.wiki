@@ -31,7 +31,7 @@ We commit to accurately reflecting what we hear from citizens. We report back to
 
 We commit to continuous learning and adaptation in our approach to public engagement, and to promoting a culture of engagement, consultation, and collaboration across the public service. We build on our successes, learn from our failures, and share our experiences. 
 
-_**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit).
+**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit).
 
 ____
 As a participant…   
