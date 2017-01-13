@@ -20,7 +20,7 @@ We [listen and] talk to interested and affected Canadians about issues that matt
 
 **Accessible and Inclusive**  
 
-We include a range of views and perspectives that reflect the diversity of stakeholders and target populations. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, information, digital, or other. We offer a variety of channels/mixed methods to engage. 
+We engage a range of views and perspectives that reflect the diversity of stakeholders and target populations. We reduce barriers to participation, whether physical, cultural, geographical, linguistic, information, digital, or other. We offer a variety of channels/mixed methods to engage. 
 
 **Accountable and Responsive**  
 
