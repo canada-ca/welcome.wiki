@@ -10,7 +10,7 @@ Open engagement and constructive dialogue with the public results in better prog
 
 **Open and Transparent**  
 
-We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know what the purpose of engagement and how their input will be used.
+We communicate with Canadians about engagement opportunities that may be of interest to them. We let Canadians know the purpose of engagement and how their input will be used.
 
 
 **Meaningful and Relevant**  
