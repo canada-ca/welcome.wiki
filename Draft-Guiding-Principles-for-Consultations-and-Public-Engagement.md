@@ -1,4 +1,4 @@
-<p align="right">[[français|Ebauche des Principes directeurs des consultations et de la participation du public]]</p>
+<p align="right">[[français|Ébauche des Principes directeurs des consultations et de la participation du public]]</p>
 
 _Note: this page is currently being updated informed by discussions at GovMaker 2016 and as a result of posting here._
 
