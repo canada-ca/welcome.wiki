@@ -19,7 +19,7 @@ Nous [écoutons] les Canadians intéressés et discutons avec eux des enjeux qui
 
 
 **Accessibilité et inclusion**  
-Nous intégrons à nos discussions une vaste gamme de perspectives et de points de vue qui reflètent la diversité des intervenants et des publics cibles. Nous réduisons les obstacles à la participation, qu’ils soient de nature physique, culturelle, géographique, linguistique, numérique ou autre. Nous proposons une varitété de moyens/méthodes mixtes pour participer. 
+Nous intégrons à nos discussions une vaste gamme de perspectives et de points de vue qui reflètent la diversité des intervenants et des publics cibles. Nous réduisons les obstacles à la participation, qu’ils soient de nature physique, culturelle, géographique, linguistique, numérique ou autre. Nous proposons une variété de moyens/méthodes mixtes pour participer. 
 
 **Responsabilité et réceptivité**  
 Nous nous engageons à tenir compte avec précision des commentaires que nous ont transmis les citoyens. Nous faisons un rapport aux participants et aux Canadiens pour leur expliquer nos décisions, incluant  la manière dont leurs contributions ont été utilisées. 
