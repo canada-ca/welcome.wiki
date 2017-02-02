@@ -15,7 +15,7 @@ Nous communiquons avec les Canadiens au sujet des opportunités de participation
 
 **Sens et pertinence**  
 
-Nous [écoutons] les Canadians intéressés et touchés et discutons avec eux des enjeux qui leur tiennent à cœur. [Lorsque nous organisons des rencontres avec des participants,] nous indiquons clairement quels sont les enjeux et dans quelle mesure il est possible d’apporter des changements.
+Nous [écoutons] les Canadiens intéressés et touchés et discutons avec eux des enjeux qui leur tiennent à cœur. [Lorsque nous organisons des rencontres avec des participants,] nous indiquons clairement quels sont les enjeux et dans quelle mesure il est possible d’apporter des changements.
 
 
 **Accessibilité et inclusion**  
