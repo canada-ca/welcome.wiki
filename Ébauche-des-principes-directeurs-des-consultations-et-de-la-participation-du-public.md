@@ -1,7 +1,5 @@
 <p align="right">[[English| Draft Guiding Principles for Consultations and Public Engagement]]</p>
 
-_Note : nous révisons présentement cette page à partir des dicussions qui ont eu lieu durant GovMaker 2016 et des commentaires émis suite à la publication de ce message._ 
-
 Le gouvernement du Canada reconnaît que la participation significative du public représente un élément important d’un gouvernement efficace, ouvert et transparent. Nous nous engageons à faire participer le public et les intervenants à l’élaboration de nos priorités, politiques, programmes et services.
 
 
