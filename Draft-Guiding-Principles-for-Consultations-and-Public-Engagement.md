@@ -1,7 +1,5 @@
 <p align="right">[[français|Ébauche des Principes directeurs des consultations et de la participation du public]]</p>
 
-_Note: this page is currently being updated informed by discussions at GovMaker 2016 and as a result of posting here._
-
 The Government of Canada recognizes that meaningful public engagement is an important part of an effective, open, and transparent government. We are committed to engaging the public and stakeholders in the development of our priorities, policies, programs and services. 
 
 
@@ -31,7 +29,7 @@ We commit to accurately reflecting what we hear from citizens. We report back to
 
 We commit to continuous learning and adaptation in our approach to public engagement, and to promoting a culture of engagement, consultation, and collaboration across the public service. We build on our successes, learn from our failures, and share our experiences. 
 
-**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit), and a workshop at GovMaker 2016 on the theme of [open dialogue and the role of  public engagement principles in practice](https://github.com/canada-ca/welcome/issues/5).
+**Note:** this set of draft principles was developed by the Principles and Guidelines Working Group of the Government of Canada Consultations Community of Practice, in collaboration with the Community. It was informed by a scan of domestic and international best practices, including frameworks, policies, and guidelines in operation in federal departments, and benefited from a [workshop on open dialogue principles at the Canadian Open Dialogue Forum 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit), and a [workshop at GovMaker 2016 on the theme of open dialogue and the role of  public engagement principles in practice](https://github.com/canada-ca/welcome/issues/5).
 
 ____
 As a participant…   
