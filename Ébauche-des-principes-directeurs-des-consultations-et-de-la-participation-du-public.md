@@ -1,6 +1,6 @@
 <p align="right">[[English| Draft Guiding Principles for Consultations and Public Engagement]]</p>
 
-Note : nous révisons présentement cette page à partir des dicussions qui ont eu lieu durant GovMaker 2016 et des commentaires émis suite à la publication de ce message. 
+_Note : nous révisons présentement cette page à partir des dicussions qui ont eu lieu durant GovMaker 2016 et des commentaires émis suite à la publication de ce message._ 
 
 Le gouvernement du Canada reconnaît que la participation significative du public représente un élément important d’un gouvernement efficace, ouvert et transparent. Nous nous engageons à faire participer le public et les intervenants à l’élaboration de nos priorités, politiques, programmes et services.
 
@@ -28,8 +28,8 @@ Nous nous engageons à tenir compte avec précision des commentaires que nous on
 
 Nous préconisons l’apprentissage et l’adaptation continus dans le cadre de nos activités de participation du public. Nous nous engageons à promouvoir une culture de participation, de consultation et de collaboration dans l’ensemble de la fonction publique. Nous misons sur nos réalisations, apprenons de nos erreurs et partageons nos expériences.
 
-_**Note:** Cet ensemble de principes a été élaboré par le Groupe de travail sur les principes et lignes directrices de la communauté de pratique des consultations du gouvernement du Canada, en collaboration avec la communauté. Il a été informé par une analyse des meilleures pratiques nationales et internationales, y compris des cadres, des politiques et des lignes directrices en vigueur dans les ministères fédéraux, et [a bénéficié d'un atelier sur les principes du dialogue ouvert lors du Forum Canadien du dialogue ouvert 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit)._	
-
+_**Note:** Cet ensemble de principes a été élaboré par le Groupe de travail sur les principes et lignes directrices de la communauté de pratique des consultations du gouvernement du Canada, en collaboration avec la communauté. Il a été informé par une analyse des meilleures pratiques nationales et internationales, y compris des cadres, des politiques et des lignes directrices en vigueur dans les ministères fédéraux. Il a bénéficié d'un [atelier sur les principes du dialogue ouvert lors du Forum Canadien du dialogue ouvert 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit), aussi qu'un [atelier autour du thème du dialogue ouvert et du rôle des principes en matière de participation du public dans la pratique lors du conférence GovMaker 2017](https://github.com/canada-ca/welcome/issues/5).
+	
 ----
 En tant que participant…   
 En tant qu’organisation d’intervenants…  
