@@ -6,27 +6,27 @@ Le gouvernement du Canada reconnaît que la participation significative du publi
 Une participation ouverte et un dialogue constructif avec le public se traduisent par de meilleurs programmes et services pour les Canadiens. Bien que la mobilisation se fasse sous diverses formes— qu’il s’agisse d’une collaboration avec des groupes ou d’une vaste consultation publique sur des enjeux politiques importants — nous nous engageons à démontrer les  principes suivants à travers nos initiatives de participation du public.
 
 
-**Ouverture et transparence**  
+**Transparence**  
 
 Nous communiquons avec les Canadiens au sujet des opportunités de participation susceptibles de les intéresser. Nous informons les Canadiens de l'objectif de l'initiative de participation et de la manière dont leurs commentaires seront utilisés. 
 
 
-**Sens et pertinence**  
+**Pertinence**  
 
-Nous [écoutons] les Canadiens intéressés et touchés et discutons avec eux des enjeux qui leur tiennent à cœur. [Lorsque nous organisons des rencontres avec des participants,] nous indiquons clairement quels sont les enjeux et dans quelle mesure il est possible d’apporter des changements.
+Nous écoutons les Canadiens intéressés et touchés et discutons avec eux des enjeux qui leur tiennent à cœur. Lorsque nous organisons des rencontres avec des participants, nous indiquons clairement quels sont les enjeux et dans quelle mesure il est possible d’apporter des changements.
 
 
-**Accessibilité et inclusion**  
+**Inclusion**  
 Nous intégrons à nos discussions une vaste gamme de perspectives et de points de vue qui reflètent la diversité des intervenants et des publics cibles. Nous réduisons les obstacles à la participation, qu’ils soient de nature physique, culturelle, géographique, linguistique, numérique ou autre. Nous proposons une variété de moyens/méthodes mixtes pour participer. 
 
-**Responsabilité et réceptivité**  
-Nous nous engageons à tenir compte avec précision des commentaires que nous ont transmis les citoyens. Nous faisons un rapport aux participants et aux Canadiens pour leur expliquer nos décisions, incluant  la manière dont leurs contributions ont été utilisées. 
+**Responsabilité**  
+Nous nous engageons à rendre publics les commentaires des participants. Nous faisons un rapport aux participants et aux Canadiens pour leur expliquer nos décisions, incluant  la manière dont leurs contributions ont été utilisées. 
 
-**Progrès et flexibilité**  
+**Flexibilité**  
 
 Nous préconisons l’apprentissage et l’adaptation continus dans le cadre de nos activités de participation du public. Nous nous engageons à promouvoir une culture de participation, de consultation et de collaboration dans l’ensemble de la fonction publique. Nous misons sur nos réalisations, apprenons de nos erreurs et partageons nos expériences.
 
-**Note:** Cet ensemble de principes a été élaboré par le Groupe de travail sur les principes et lignes directrices de la communauté de pratique des consultations du gouvernement du Canada, en collaboration avec la communauté. Il a été informé par une analyse des meilleures pratiques nationales et internationales, y compris des cadres, des politiques et des lignes directrices en vigueur dans les ministères fédéraux. Il a bénéficié d'un [atelier sur les principes du dialogue ouvert lors du Forum Canadien du dialogue ouvert 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit), aussi qu'un [atelier autour du thème du dialogue ouvert et du rôle des principes en matière de participation du public dans la pratique lors du conférence GovMaker 2017](https://github.com/canada-ca/welcome/issues/5).
+**Note:** Cet ensemble de principes a été élaboré par le Groupe de travail sur les principes et lignes directrices de la communauté de pratique des consultations du gouvernement du Canada, en collaboration avec la communauté. Il a été informé par une analyse des meilleures pratiques nationales et internationales, y compris des cadres, des politiques et des lignes directrices en vigueur dans les ministères fédéraux. Il a bénéficié d'un [atelier sur les principes du dialogue ouvert lors du Forum Canadien du dialogue ouvert 2016](https://docs.google.com/document/d/1IV-kJJs2RfvRyBQy4V8JdPNqyIun-_PQyuDDtalxJnA/edit), un [atelier autour du thème du dialogue ouvert et du rôle des principes en matière de participation du public dans la pratique lors du conférence GovMaker 2017](https://github.com/canada-ca/welcome/issues/5), aussi que Politique s’enflamme, mars 2017. 
 	
 ----
 En tant que participant…   
