@@ -1,5 +1,7 @@
 <p align="right">[[français|Ébauche des Principes directeurs des consultations et de la participation du public]]</p>
 
+Official [Guiding Principles for Consultations and Public Engagement](https://open.canada.ca/en/content/principles-and-guidelines)
+
 The Government of Canada recognizes that meaningful public engagement is an important part of an effective, open, and transparent government. We are committed to engaging the public and stakeholders in the development of our priorities, policies, programs and services. 
 
 
